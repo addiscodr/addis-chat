@@ -1,3 +1,4 @@
+import 'package:addis_chat/pages/chat_page.dart';
 import 'package:addis_chat/pages/home_page.dart';
 import 'package:addis_chat/pages/onboarding_page.dart';
 import 'package:flutter/material.dart';
@@ -11,8 +12,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(debugShowCheckedModeBanner: false, home: HomePage());
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: OnboardingPage(),
+    );
   }
 }
-
-// continue from 32:00
